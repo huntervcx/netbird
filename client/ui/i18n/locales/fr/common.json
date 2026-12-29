@@ -23,6 +23,12 @@
     "tray.status.needsLogin": {
         "message": "Connexion requise"
     },
+    "tray.status.limitedAccess": {
+        "message": "Accès limité"
+    },
+    "tray.status.limitedAccessLogin": {
+        "message": "Accès limité, connexion requise"
+    },
     "tray.status.loginFailed": {
         "message": "Échec de la connexion"
     },
@@ -259,6 +265,15 @@
     },
     "connect.status.loginRequired": {
         "message": "Connexion requise"
+    },
+    "connect.status.limitedAccess": {
+        "message": "Accès limité"
+    },
+    "connect.limitedAccess.loginHint": {
+        "message": "Cet appareil a un accès limité au réseau de votre organisation. Identifiez-vous pour obtenir vos propres accès."
+    },
+    "connect.limitedAccess.connectHint": {
+        "message": "Cet appareil a un accès limité au réseau de votre organisation. Connectez-vous pour obtenir vos propres accès."
     },
     "connect.error.loginTitle": {
         "message": "Échec de la connexion"
